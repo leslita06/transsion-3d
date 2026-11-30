@@ -16,7 +16,7 @@ Aucun modèle 3D libre de droits fidèle à ces trois téléphones n'a été tro
 - relief des objectifs ajouté à l'emplacement des objectifs du visuel ;
 - boutons volume et marche, port USB-C et grille de haut-parleur modélisés sur les tranches (position estimée, non publiée par les marques).
 
-Limites honnêtes : le dos est une image appliquée sur une surface plane, pas un scan ; le relief du module photo est simplifié ; une bande étroite du dos, cachée dans le visuel officiel par l'écran posé devant, est complétée en miroir de la matière voisine. À distance de vente (écran de téléphone ou d'ordinateur) le rendu est fidèle aux visuels de la marque ; en très gros plan ce n'est pas une photo de l'appareil.
+Limites honnêtes : le dos est une image appliquée sur une surface plane, pas un scan ; le module photo est modélisé (îlot en relief sur l'itel et l'Infinix, bagues métal et verres en retrait sur les trois) d'après les visuels, pas d'après un plan technique ; une bande étroite du dos, cachée dans le visuel officiel par l'écran posé devant, est complétée en miroir de la matière voisine. À distance de vente (écran de téléphone ou d'ordinateur) le rendu est fidèle aux visuels de la marque ; en très gros plan ce n'est pas une photo de l'appareil.
 
 ## Droits et licences
 - Aucun modèle 3D sous licence libre fidèle à ces trois téléphones n'a été trouvé : les modèles ont été construits pour cette page à partir des dimensions officielles et des visuels des marques.
