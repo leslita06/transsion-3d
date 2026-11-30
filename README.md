@@ -13,11 +13,13 @@ Page en ligne : https://leslita06.github.io/transsion-3d/ (non indexée).
 Aucun modèle 3D libre de droits fidèle à ces trois téléphones n'a été trouvé (recherches Sketchfab et bibliothèques libres : seulement des téléphones génériques ou d'anciens modèles). Les modèles sont donc construits ici :
 - coque aux dimensions officielles (CAMON 40 : 164,16 × 74,64 × 7,34 mm ; NOTE 50 Pro : 163,26 × 74,43 × 7,32 mm ; CITY 100 : 167,69 × 77,47 × 7,65 mm, dimensions du CITY 100 relevées sur devicespecifications.com, l'épaisseur 7,65 mm sur itel-life.com) ;
 - face et dos habillés avec les visuels produits officiels publiés par chaque marque ;
-- relief des objectifs ajouté à l'emplacement des objectifs du visuel.
+- relief des objectifs ajouté à l'emplacement des objectifs du visuel ;
+- boutons volume et marche, port USB-C et grille de haut-parleur modélisés sur les tranches (position estimée, non publiée par les marques).
 
-Limites honnêtes : le dos est une image appliquée sur une surface plane, pas un scan ; le relief du module photo est simplifié ; une bande étroite du dos, cachée dans le visuel officiel par l'écran posé devant, est complétée par la couleur voisine ; les tranches (boutons, ports) sont unies. À distance de vente (écran de téléphone ou d'ordinateur) le rendu est fidèle aux visuels de la marque ; en très gros plan ce n'est pas une photo de l'appareil.
+Limites honnêtes : le dos est une image appliquée sur une surface plane, pas un scan ; le relief du module photo est simplifié ; une bande étroite du dos, cachée dans le visuel officiel par l'écran posé devant, est complétée en miroir de la matière voisine. À distance de vente (écran de téléphone ou d'ordinateur) le rendu est fidèle aux visuels de la marque ; en très gros plan ce n'est pas une photo de l'appareil.
 
-## Droits
+## Droits et licences
+- Aucun modèle 3D sous licence libre fidèle à ces trois téléphones n'a été trouvé : les modèles ont été construits pour cette page à partir des dimensions officielles et des visuels des marques.
 - Marques, logos et visuels produits : © TECNO, Infinix, itel (groupe TRANSSION). Utilisés ici pour présenter leurs propres produits, à valider par la marque avant toute diffusion publique.
 - Logos : fichiers vectoriels officiels des marques.
 - Visionneuse 3D : model-viewer (Google), licence Apache 2.0.
