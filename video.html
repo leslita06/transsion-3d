@@ -1,0 +1,31 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="robots" content="noindex">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;700;800&display=swap" rel="stylesheet">
+<script type="module" src="https://cdn.jsdelivr.net/npm/@google/model-viewer@3.5.0/dist/model-viewer.min.js"></script>
+<style>
+html,body{margin:0;width:1080px;height:1080px;overflow:hidden;font-family:Inter,sans-serif;color:#121417;background:radial-gradient(110% 80% at 50% 35%,#fff 0,#e9ecef 75%)}
+h1{position:absolute;top:70px;left:0;right:0;text-align:center;margin:0;font-size:54px;font-weight:800;letter-spacing:-.02em}
+.sub{position:absolute;top:142px;left:0;right:0;text-align:center;font-size:24px;color:#5d636b;font-weight:500}
+.row{position:absolute;top:210px;left:30px;right:30px;height:640px;display:grid;grid-template-columns:repeat(3,1fr)}
+model-viewer{width:100%;height:100%;--poster-color:transparent}
+.logos{position:absolute;top:868px;left:30px;right:30px;display:grid;grid-template-columns:repeat(3,1fr);text-align:center}
+.logos div{display:flex;flex-direction:column;align-items:center;gap:12px}
+.logos img{height:30px}.logos img.i{height:40px}.logos img.n{height:26px;margin:2px 0}
+.logos b{font-size:24px;font-weight:700}
+</style></head><body>
+<h1>Les téléphones en 3D</h1>
+<div class="sub">Tournez, zoomez, posez-les chez vous</div>
+<div class="row">
+ <model-viewer id="a" src="assets/models/tecno-camon-40_noir-galaxie.glb" environment-image="neutral" exposure="1.05" tone-mapping="aces" shadow-intensity="0.9" field-of-view="24deg" interaction-prompt="none"></model-viewer>
+ <model-viewer id="b" src="assets/models/infinix-note-50-pro_violet-enchante.glb" environment-image="neutral" exposure="1.05" tone-mapping="aces" shadow-intensity="0.9" field-of-view="24deg" interaction-prompt="none"></model-viewer>
+ <model-viewer id="c" src="assets/models/itel-city-100_bleu-marine.glb" environment-image="neutral" exposure="1.05" tone-mapping="aces" shadow-intensity="0.9" field-of-view="24deg" interaction-prompt="none"></model-viewer>
+</div>
+<div class="logos">
+ <div><img src="assets/logos/tecno.svg" alt="TECNO"><b>CAMON 40</b></div>
+ <div><img class="n" src="assets/logos/infinix.svg" alt="Infinix"><b>NOTE 50 Pro</b></div>
+ <div><img class="i" src="assets/logos/itel.svg" alt="itel"><b>CITY 100</b></div>
+</div>
+<script>
+window.pose = (deg) => { ['a','b','c'].forEach((id,i)=>{const m=document.getElementById(id); m.cameraOrbit=`${deg + i*40}deg 80deg auto`; m.jumpCameraToGoal();}); };
+window.pret = () => ['a','b','c'].every(id=>document.getElementById(id).loaded);
+</script>
+</body></html>

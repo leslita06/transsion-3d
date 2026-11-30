@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>TECNO, Infinix, itel : les téléphones en 3D</title>
+<meta name="description" content="TECNO CAMON 40, Infinix NOTE 50 Pro et itel CITY 100 en 3D : faites-les tourner, zoomez, posez-les chez vous.">
+<link rel="icon" href="assets/logos/tecno.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css?v=20261130a">
+<script type="module" src="https://cdn.jsdelivr.net/npm/@google/model-viewer@3.5.0/dist/model-viewer.min.js"></script>
+</head>
+<body>
+
+<header class="top">
+  <div class="logos" aria-label="Marques">
+    <img src="assets/logos/tecno.svg" alt="TECNO" class="lg lg-tecno">
+    <img src="assets/logos/infinix.svg" alt="Infinix" class="lg lg-infinix">
+    <img src="assets/logos/itel.svg" alt="itel" class="lg lg-itel">
+  </div>
+  <div class="titre">
+    <h1>Les téléphones en 3D</h1>
+    <p>Faites-les tourner, zoomez, touchez un point pour lire la fiche.</p>
+  </div>
+</header>
+
+<nav class="picker" id="picker" aria-label="Choisir un téléphone"></nav>
+
+<main class="grille">
+  <section class="scene-col">
+    <div class="stage">
+      <model-viewer id="mv"
+        alt="Téléphone en 3D"
+        camera-controls touch-action="pan-y" interaction-prompt="none"
+        auto-rotate auto-rotate-delay="0" rotation-per-second="24deg"
+        environment-image="neutral" exposure="1.05" tone-mapping="aces"
+        shadow-intensity="0.9" shadow-softness="1"
+        camera-orbit="25deg 78deg auto" min-camera-orbit="auto 20deg auto" max-camera-orbit="auto 160deg auto"
+        field-of-view="26deg" min-field-of-view="8deg" max-field-of-view="30deg"
+        ar ar-modes="webxr scene-viewer quick-look" ar-scale="fixed" ar-placement="floor"
+        loading="eager" reveal="auto">
+        <button slot="ar-button" class="ar-native" aria-hidden="true" tabindex="-1"></button>
+        <div class="loading" slot="progress-bar"><span id="bar"></span></div>
+      </model-viewer>
+    </div>
+    <div class="barre">
+      <div class="couleurs">
+        <span class="lib">Couleur</span>
+        <div id="couleurs" class="pastilles-c"></div>
+        <span id="nom-couleur" class="nom-c"></span>
+      </div>
+      <div class="actions">
+        <button class="btn btn-doux" id="tourne" aria-pressed="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12a9 9 0 1 1-3-6.7M21 4v5h-5"/></svg><span>Pause</span></button>
+        <button class="btn btn-doux" id="recentrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8z"/></svg><span>Recentrer</span></button>
+        <button class="btn" id="ar-go"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 3 7v10l9 5 9-5V7zM3 7l9 5 9-5M12 12v10"/></svg><span>Voir chez moi</span></button>
+      </div>
+    </div>
+  </section>
+
+  <aside class="fiche" aria-live="polite">
+    <div class="fiche-tete">
+      <img id="f-logo" src="" alt="" class="f-logo">
+      <h2 id="f-nom"></h2>
+      <p id="f-accroche" class="accroche"></p>
+    </div>
+    <div class="points" id="points" role="list"></div>
+    <div class="detail" id="detail">
+      <div class="d-chiffre" id="d-chiffre"></div>
+      <h3 id="d-titre"></h3>
+      <p id="d-texte"></p>
+      <a id="d-source" class="source" target="_blank" rel="noopener"></a>
+    </div>
+    <div class="achat">
+      <a class="btn btn-wa" id="wa" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21l1.6-4.7A8.5 8.5 0 1 1 8 19.6zM9 8.5c0 3 3.5 6.5 6.5 6.5l1.3-1.6-2.2-1.1-1 1c-1.2-.5-2.4-1.7-2.9-2.9l1-1-1.1-2.2z"/></svg><span>Où l'acheter</span></a>
+      <a class="lien" id="boutiques" target="_blank" rel="noopener">Boutiques officielles</a>
+    </div>
+    <p class="fine" id="f-fine"></p>
+  </aside>
+</main>
+
+<footer class="credits" id="credits"></footer>
+
+<div class="modal" id="armodal" hidden>
+  <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="a-t">
+    <button class="close" id="a-close" aria-label="Fermer">×</button>
+    <h2 id="a-t">Voir chez moi</h2>
+    <p>Ouvrez cette page sur un téléphone Android ou un iPhone, puis touchez « Voir chez moi » : le téléphone apparaît à sa taille réelle, posé devant vous, grâce à la caméra.</p>
+  </div>
+</div>
+
+<script type="module" src="assets/app.js?v=20261130a"></script>
+</body>
+</html>
