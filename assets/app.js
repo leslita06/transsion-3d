@@ -1,4 +1,4 @@
-import { TELEPHONES } from './data.js?v=20261130a';
+import { TELEPHONES } from './data.js?v=20261130b';
 
 // Numéro WhatsApp de vente à renseigner (format international sans +). Vide : WhatsApp s'ouvre avec le message prêt, à transférer.
 const WHATSAPP = '';
