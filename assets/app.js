@@ -137,6 +137,6 @@ $('#armodal').onclick = e => { if (e.target.id === 'armodal') $('#armodal').hidd
 // chargement
 mv.addEventListener('progress', e => { $('#bar').style.width = (e.detail.totalProgress * 100) + '%'; });
 
-$('#credits').innerHTML = `Modèles 3D réalisés d'après les dimensions officielles et les visuels produits publiés par TECNO, Infinix et itel (rendu fidèle aux visuels, pas un scan de l'appareil). Marques, logos et visuels : © TECNO, Infinix, itel (groupe TRANSSION). Caractéristiques relevées le 30/11/2026 sur les fiches officielles, sources citées sous chaque point ; elles peuvent varier selon la version vendue.`;
+$('#credits').innerHTML = `Modèles 3D réalisés d'après les dimensions officielles et les visuels produits publiés par TECNO, Infinix et itel (rendu fidèle aux visuels, pas un scan de l'appareil). Marques, logos et visuels : © TECNO, Infinix, itel (groupe TRANSSION). Caractéristiques relevées le 30/11/2026 sur les fiches officielles, sources citées sous chaque point ; elles peuvent varier selon la version vendue. Visionneuse 3D : model-viewer (Google, licence Apache 2.0). Police Inter (SIL Open Font License).`;
 
 choisir(location.hash.slice(1));
