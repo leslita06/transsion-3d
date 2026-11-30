@@ -7,7 +7,7 @@ const BOUTIQUES = {
   'infinix-note-50-pro': 'https://ci.infinixmobility.com/find-a-store',
   'itel-city-100': 'https://www.itel-life.com/fr/products/phone/city-series/city-100',
 };
-const V = '20261130a';
+const V = '20261130b';
 const $ = s => document.querySelector(s);
 const mv = $('#mv');
 const etat = { t: TELEPHONES[0], c: null, p: null };
